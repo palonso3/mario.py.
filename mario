@@ -1,0 +1,15 @@
+#Pablo Alonso Session 01 Mario & Git
+def pyramid_height():
+    print("HELLO AND WELCOME TO THE MARIO PYRAMID HEIGHT CALCULATOR!")  
+    input_height = int(input("Please enter the height of the pyramid (between 1 and 8): "))
+    while input_height < 1 or input_height > 8:
+        print("Invalid input. Please enter a number between 1 and 8.")
+        input_height = int(input("Please enter the height of the pyramid (between 1 and 8): "))
+    print("PYRAMID HEIGHT IS : " + str(input_height))
+    for i in range(1, input_height + 1):
+        print(" " * (input_height - i) + "#" * i + "  " + "#" * i)
+    
+    
+
+
+pyramid_height()
